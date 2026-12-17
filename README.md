@@ -1,16 +1,26 @@
-# 👋 Hi, I’m Parsa
-[![Linkedin Badge](https://img.shields.io/badge/-MohamadParsa-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/mohamadparsa/)](https://www.linkedin.com/in/mohamadparsa/)
-[![Skype Badge](https://img.shields.io/badge/-@Parsa-f4f4f4?style=flat&labelColor=f4f4f4&logo=Skype&link=https://join.skype.com/invite/xd6fc6q7NMKh)](https://join.skype.com/invite/xd6fc6q7NMKh)
-[![StackOverFlow Badge](https://img.shields.io/badge/-Parsa-47CCCC?style=flat&logo=StackOverflow&logoColor=white&link=https://stackoverflow.com/users/13634380/parsa)](https://stackoverflow.com/users/13634380/parsa)
-[![Gmail Badge](https://img.shields.io/badge/-MohamadParsa-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:MohamadParsa@gmail.com)](mailto:MohamadParsa@gmail.com)
+# Mohamad Parsa
 
-Solution-driven senior back-end developer, adept at contributing to a highly collaborative work environment, finding solutions, and determining customer satisfaction. Proven experience developing consumer-focused applications using GoLang, .Net, and SQL Server. Built products for web and mobile app users over 12+ years, meeting the highest standards for web design, user experience, best practices, and speed. Designed and developed web applications across multiple APIs, third-party integrations, and databases.
+## Senior Backend Engineer | Go | Distributed Systems | Technical Lead
 
-- :airplane: I'm working in the International Flight Ticket team at SnappTrip.
-- 🌱 I’m currently learning Blockchain topic with Golang.
-- :rocket: I’m looking to collaborate on Golang projects and professional teams.
+I build reliable backend systems and customer-facing platforms with 12+ years of professional experience. My recent work focuses on Go microservices, distributed and event-driven systems, service reliability, and travel technology.
 
-<!---
-MohamadParsa/MohamadParsa is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Technical Lead on the International Flight Ticket team at [SnappTrip](https://www.snapptrip.com/)
+- Led the migration of critical services from Scala to Go, reducing server resource costs by more than 50%
+- Led and mentored backend teams of up to 7–10 engineers
+- Improved runtime latency by approximately 20% through technical and architectural improvements
+- Interested in backend systems, platform engineering, and reliable Go services
+
+### Core technologies
+
+**Go** · Microservices · Distributed systems · REST · gRPC · Protobuf · Kafka · PostgreSQL · SQL Server · MongoDB · Redis · Docker · Kubernetes · Helm · OpenTelemetry
+
+### Selected projects
+
+- [marketplace](https://github.com/MohamadParsa/marketplace) — Go API and React applications for a marketplace platform, with PostgreSQL, Redis, automated tests, and CI
+- [The Delivery Software with DDD structure and Go](https://github.com/MohamadParsa/The-Delivery-Software-with-DDD-structure-and-GoLang) — Delivery-domain backend example using Go and domain-driven design
+- [Design Patterns with Go](https://github.com/MohamadParsa/Design-Patterns-with-Go) — Design-pattern examples implemented in Go
+- [BlockChain](https://github.com/MohamadParsa/BlockChain) — A learning project exploring blockchain network components in Go
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/mohamadparsa/) · [Stack Overflow](https://stackoverflow.com/users/13634380/parsa) · [Email](mailto:MohamadParsa@gmail.com)
