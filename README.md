@@ -21,6 +21,10 @@ I build reliable backend systems and customer-facing platforms with 12+ years of
 - [Design Patterns with Go](https://github.com/MohamadParsa/Design-Patterns-with-Go) — Design-pattern examples implemented in Go
 - [BlockChain](https://github.com/MohamadParsa/BlockChain) — A learning project exploring blockchain network components in Go
 
+### Planned open-source projects
+
+I am exploring seven practical projects across backend reliability, privacy, release safety, and AI-assisted developer tooling. The [project proposals](projects/README.md) document the goal, technical challenges, MVP boundary, and success criteria for each one.
+
 ### Connect
 
 [LinkedIn](https://www.linkedin.com/in/mohamadparsa/) · [Stack Overflow](https://stackoverflow.com/users/13634380/parsa) · [Email](mailto:MohamadParsa@gmail.com)
